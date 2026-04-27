@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança e LGPD</title>
+    <style>
+        :root { --primary: #003366; --secondary: #2d3748; --accent: #3182ce; --bg: #f8fafc; --text: #1a202c; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; margin: 0; }
+        header { background: var(--primary); color: white; padding: 3rem; text-align: center; }
+        nav { background: var(--secondary); padding: 1rem; text-align: center; position: sticky; top: 0; }
+        nav a { color: white; margin: 0 20px; text-decoration: none; font-weight: 600; }
+        .container { max-width: 900px; margin: 3rem auto; padding: 0 2rem; }
+        .card { background: white; padding: 2.5rem; border-radius: 12px; margin-bottom: 2.5rem; border-top: 8px solid var(--primary); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        h2 { color: var(--primary); margin-top: 0; }
+        h3 { color: var(--accent); border-bottom: 1px solid #e2e8f0; padding-bottom: 10px; margin-top: 2rem; }
+        .artigo-ref { font-weight: bold; background: #ebf8ff; color: #2c5282; padding: 4px 12px; border-radius: 20px; font-size: 0.9rem; }
+        ul { padding-left: 1.5rem; }
+        li { margin-bottom: 12px; }
+    </style>
+</head>
+<body>
+    <header><h1>A Responsabilidade de Blindar o Sistema</h1></header>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="lgpd.html">Segurança (LGPD)</a>
+        <a href="eca.html">Proteção (ECA)</a>
+    </nav>
+    <div class="container">
+        <div class="card">
+            <h2>Blindagem de Dados (Art. 46, 47, 50 e 51)</h2>
+            <p>A Lei Geral de Proteção de Dados (Lei 13.709) exige que o desenvolvedor adote medidas técnicas e administrativas aptas a proteger os dados pessoais.</p>
+
+            <h3>Segurança Técnica <span class="artigo-ref">Art. 46 e 47</span></h3>
+            <p>O sistema deve ser projetado para evitar acessos não autorizados e situações acidentais de destruição ou perda. Isso inclui:</p>
+            <ul>
+                <li><strong>Criptografia:</strong> Transformar dados em códigos ilegíveis para invasores.</li>
+                <li><strong>Controle de Acesso:</strong> Garantir que apenas pessoas autorizadas visualizem informações sensíveis.</li>
+                <li><strong>Confidencialidade:</strong> O dever de sigilo persiste mesmo após o fim da relação profissional.</li>
+            </ul>
+
+            <h3>Governança e Boas Práticas <span class="artigo-ref">Art. 50 e 51</span></h3>
+            <p>O programador deve seguir padrões técnicos que facilitem o controle do usuário sobre seus próprios dados. O estímulo à autorregulação e a criação de interfaces transparentes são fundamentais para a conformidade legal.</p>
+        </div>
+    </div>
+</body>
+</html>
